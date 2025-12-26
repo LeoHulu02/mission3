@@ -1,0 +1,87 @@
+/* Responsive Styles */
+
+/* Tablet & Mobile */
+@media (max-width: 768px) {
+	/* Header */
+	.main-header .container {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+
+	.header-right {
+		gap: 10px;
+	}
+
+	.category-menu {
+		display: none; /* Hide category menu on mobile for now */
+	}
+
+	/* Auth Pages */
+	.auth-box {
+		margin: 0 15px 50px;
+		padding: 30px 20px;
+	}
+
+	/* Hero Section */
+	.hero .container {
+		height: auto;
+		min-height: 400px;
+		margin-top: 10px;
+	}
+
+	.hero-content h1 {
+		font-size: 1.8rem;
+	}
+
+	.hero-content p {
+		font-size: 0.95rem;
+	}
+
+	/* Course Section */
+	.category-nav ul {
+		gap: 15px;
+		white-space: nowrap;
+		overflow-x: auto;
+		padding-bottom: 10px;
+		flex-wrap: nowrap;
+	}
+
+	.course-grid {
+		grid-template-columns: 1fr; /* 1 Column on mobile */
+	}
+
+	/* Newsletter */
+	.newsletter .container {
+		padding: 40px 20px;
+	}
+
+	.newsletter-form {
+		flex-direction: column;
+	}
+
+	.newsletter-form button {
+		width: 100%;
+	}
+
+	.newsletter h3 {
+		font-size: 1.5rem;
+	}
+
+	/* Footer */
+	.footer-grid {
+		grid-template-columns: 1fr;
+		gap: 30px;
+	}
+
+	.footer-brand,
+	.footer-links {
+		text-align: left;
+	}
+
+	.footer-bottom {
+		flex-direction: column-reverse;
+		align-items: flex-start;
+		gap: 20px;
+	}
+}
